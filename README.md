@@ -1,5 +1,7 @@
 # pjh_cli
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/pjh456/pjh_cli/blob/main/LICENSE)
+
 C++20 CLI library with Rust-style error handling. Compile-time option keys, subcommand tree, fuzzy matching, and REPL mode.
 
 ## Requirements
